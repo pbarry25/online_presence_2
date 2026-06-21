@@ -1,0 +1,3 @@
+[submodule "online_presence"]
+	path = online_presence
+	url = https://github.com/pbarry25/online_presence.git
